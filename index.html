@@ -53,6 +53,7 @@
               <li><a href="#about">About</a></li>
               <li><a href="#experience">Experience</a></li>
               <li><a href="#portfolio">Projects</a></li>
+              <li><a href="#umc">UMC</a></li>
               <li><a href="#contact">Contact</a></li>
           </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
@@ -205,6 +206,28 @@
 
                       <h3 class="experience-title fw-bold">Activities</h3>
 
+<!-- Leren activity -->
+<div class="experience-item">
+    <h4>산학프로젝트 1·2·3 | Leren</h4>
+    <h5>2026.09 ~ 2026.12</h5>
+    <p><em>팀 이게 되네 | Backend &amp; Mobile</em></p>
+    <ul>
+        <li>마이페이지, AI 문항 생성·저장, 복습 API 및 접근 권한·출처 검증</li>
+        <li>백엔드 작업 PR 6건, Android 알림 연동 PR 1건</li>
+    </ul>
+    <a href="leren.html">프로젝트 상세 보기 →</a>
+</div>
+
+
+<!-- UMC workbook activity -->
+<div class="experience-item">
+    <h4>UMC | Frontend &amp; Backend Study</h4>
+    <h5>2026.09 ~ 2026.12</h5>
+    <p>워크북 1~10주차 · 영화 서비스 구현, API 연동, 인증·인가, 자동화 테스트 및 프론트엔드 배포</p>
+    <a href="umc.html">워크북 상세 보기 →</a>
+</div>
+
+
 
                     <div class="experience-item">
                         <h4>제11회 NE(O)RDINARY 해커톤</h4>
@@ -241,6 +264,7 @@
                           <h4>Projects</h4>
                           <h5>2026</h5>
                           <ul>
+    <li>Leren 산학프로젝트 1·2·3</li>
                               <li>힐끔(Hilkkeum) 해커톤 팀 프로젝트</li> 
                               <li>모이미(FairMeet) 팀 프로젝트</li>
                               <li>AWS 기반 웹 서버 구축</li>
@@ -276,7 +300,18 @@
           <div class="container">
                   <div class="row gy-4 justify-content-center">
 
-                    <!-- 힐끔 -->
+                    <!-- Leren -->
+<div class="col-lg-4 col-md-6">
+    <a href="leren.html">
+        <img src="assets/img/portfolio/leren.jpg" class="img-fluid rounded project-img" alt="Leren 경제 학습 RPG">
+    </a>
+    <h4 class="mt-3">Leren</h4>
+    <p class="text-primary fw-bold mb-1">산학프로젝트 1·2·3</p>
+    <p class="mb-1">경제·금융 학습 RPG</p>
+    <p class="text-muted small">Backend · Express · PostgreSQL · Android</p>
+</div>
+
+<!-- 힐끔 -->
                     <div class="col-lg-4 col-md-6">
                         <a href="hilkkeum.html">
                             <img src="assets/img/portfolio/hilkkeum.png"
@@ -288,10 +323,7 @@
                             힐끔 (Hilkkeum)
                         </h4>
 
-                        <p class="text-primary fw-bold mb-1">
-                            <i class="bi bi-trophy-fill me-1"></i>
-                            제11회 NE(O)RDINARY 해커톤 수상
-                        </p>
+                        <p class="fw-bold mb-1" style="color:#946700"><i class="bi bi-trophy-fill me-1"></i>제11회 NE(O)RDINARY 해커톤 최우수상</p>
 
                         <p class="mb-1">커플 비밀 미션 데이트 게임</p>
 
@@ -325,7 +357,46 @@
               </div>
 
       </section><!-- /Portfolio Section -->
-      <!-- Contact Section -->
+      <!-- UMC workbook section -->
+<section id="umc" class="section">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>UMC</h2>
+    <p>2026.09 ~ 2026.12 · Frontend &amp; Backend 워크북 1~10주차</p>
+  </div>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <article class="h-100 border rounded-3 p-4 bg-white shadow-sm">
+          <i class="bi bi-window text-primary fs-2" aria-hidden="true"></i>
+          <h3 class="h4 mt-3">UMCine | Frontend</h3>
+          <p>영화 목록·검색·상세, 인증·프로필, 즐겨찾기 API 연동. Next.js App Router 전환 및 Vercel 배포.</p>
+          <p class="small text-muted">React · TypeScript · Next.js · TanStack Query · Zustand</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="umc.html#weekly" class="btn btn-outline-primary btn-sm">워크북 상세</a>
+            <a href="https://github.com/mjhab/UMC-Study/tree/12eb7557edca1d7dd17380e5ce3f5c30f61d100a" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-1"></i>코드</a>
+            <a href="https://umcine-swart.vercel.app" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener noreferrer">데모</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6">
+        <article class="h-100 border rounded-3 p-4 bg-white shadow-sm">
+          <i class="bi bi-server text-primary fs-2" aria-hidden="true"></i>
+          <h3 class="h4 mt-3">REST API | Backend</h3>
+          <p>회원·인증·평점·즐겨찾기 API, DB 트랜잭션, Swagger 문서 및 자동화 테스트.</p>
+          <p class="small text-muted">NestJS · TypeORM · MySQL · JWT · Jest · Supertest</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="umc.html#verification" class="btn btn-outline-primary btn-sm">테스트 및 구현</a>
+            <a href="https://github.com/mjhab/UMC-Study/tree/3b67ec61ac55fb05a669838afd0f456131510144" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-1"></i>코드</a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="text-center mt-4"><a class="btn btn-primary" href="umc.html">UMC 전체 활동 보기 <i class="bi bi-arrow-right ms-1"></i></a></div>
+  </div>
+</section>
+<!-- /UMC workbook section -->
+
+<!-- Contact Section -->
       <section id="contact" class="contact section">
 
           <div class="container section-title" data-aos="fade-up">

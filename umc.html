@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UMC | 김효민 Portfolio</title>
+<meta content="UMC 1~10주차 개인 워크북: React·Next.js·NestJS 기반 영화 서비스 개발" name="description"/>
+<meta content="" name="keywords"/>
+<!-- Favicons -->
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet"/>
+<!-- Vendor CSS Files -->
+<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"/>
+<link href="assets/vendor/aos/aos.css" rel="stylesheet"/>
+<link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
+<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<!-- Main CSS File -->
+<link href="assets/css/main.css" rel="stylesheet"/>
+<!-- =======================================================
+  * Template Name: DevFolio
+  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+
+<style>
+.umc-wrap{max-width:1100px;margin:auto}.umc-wrap section{padding:36px 0;border-bottom:1px solid #e5e7eb}.umc-wrap h2{font-size:clamp(1.35rem,3vw,1.85rem);font-weight:700;margin-bottom:18px}.umc-wrap h3{font-size:1.15rem;font-weight:700;line-height:1.4}.umc-wrap p,.umc-wrap li{line-height:1.75}.umc-wrap p:last-child,.umc-wrap ul:last-child{margin-bottom:0}.umc-wrap .btn{white-space:normal}.umc-hero{padding:clamp(25px,5vw,48px);background:#203751;color:#fff;border-radius:14px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}.umc-hero h2{font-size:clamp(2rem,5vw,3rem);color:#fff;margin:0 0 12px}.umc-hero p{color:#e7f1fa}.umc-hero .umc-kicker{font-size:.9rem;font-weight:600;color:#c3defd}.umc-hero .btn-outline-light{border-color:#b9d1ec;color:#fff}.umc-hero .btn-outline-light:hover{background:#fff;color:#203751}.umc-hero .umc-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.umc-metric{background:#ffffff12;border:1px solid #ffffff32;border-radius:10px;padding:16px;line-height:1.45}.umc-metric b{display:block;font-size:1.7rem;font-weight:750;color:#fff}.umc-metric small{color:#e4edf8}.umc-panel{border:1px solid #dfe5ec;border-radius:12px;padding:20px;height:100%;min-width:0}.umc-panel .bi{color:#0078ff}.umc-tag{display:inline-block;border:1px solid #dce3eb;border-radius:6px;color:#40566d;font-size:.85rem;padding:5px 10px;margin:3px 2px}.umc-subtitle{font-size:.9rem;color:#52677c;font-weight:600;margin-bottom:10px}.umc-notice{color:#52677c;font-size:.9rem}.umc-week{border:1px solid #dfe5ec;border-radius:12px;padding:20px;margin-bottom:14px}.umc-week-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}.umc-week-head h3{margin:0}.umc-week-num{color:#0078ff;font-size:.9rem;font-weight:700}.umc-week-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.umc-week-col{padding:16px;background:#f5f8fc;border-radius:9px;min-width:0}.umc-week-col ul{padding-left:1.2rem;margin-bottom:10px}.umc-week-col p{margin-bottom:10px}.umc-week-col a,.umc-wrap code{overflow-wrap:anywhere}.umc-week-col a{font-size:.9rem;font-weight:600}.umc-label{font-size:.84rem;font-weight:700;color:#344e69;margin-bottom:7px}.umc-wrap code{color:#314f72}.umc-flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.umc-flow span{padding:10px 12px;background:#f1f5fa;border:1px solid #dce6ef;border-radius:8px;font-size:.9rem;font-weight:600}.umc-flow i{color:#0078ff}.umc-flow .umc-arrow{background:none;border:0;padding:0}.umc-wrap a:focus-visible{outline:3px solid #0078ff;outline-offset:3px}
+@media(max-width:767px){.umc-hero,.umc-week-grid{grid-template-columns:1fr}.umc-hero{gap:18px}.umc-week,.umc-panel{padding:15px}.umc-week-col{padding:14px}.umc-wrap section{padding:28px 0}}
+</style>
+</head>
+<body class="portfolio-details-page">
+<header class="header d-flex align-items-center sticky-top" id="header">
+<div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+<a class="logo d-flex align-items-center" href="index.html">
+<!-- Uncomment the line below if you also wish to use an image logo -->
+<!-- <img src="assets/img/logo.png" alt=""> -->
+<h1 class="sitename">DevFolio</h1>
+</a>
+<nav class="navmenu" id="navmenu"><ul><li><a href="index.html#hero">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#portfolio">Projects</a></li><li><a href="index.html#umc">UMC</a></li><li><a href="index.html#contact">Contact</a></li></ul><i class="mobile-nav-toggle d-xl-none bi bi-list"></i></nav>
+</div>
+</header>
+<main class="main">
+<div class="page-title"><div class="container d-lg-flex justify-content-between align-items-center"><h1 class="mb-2 mb-lg-0">UMC</h1><nav class="breadcrumbs"><ol><li><a href="index.html">Home</a></li><li><a href="index.html#umc">UMC 활동</a></li><li class="current">워크북</li></ol></nav></div></div>
+
+<div class="container umc-wrap pb-5">
+<section id="overview">
+  <div class="umc-hero">
+    <div><p class="umc-kicker mb-2">UMC · 2026.09 – 2026.12</p><h2>UMCine &amp;<br>Backend Study</h2><p>영화 서비스를 기반으로 프론트엔드와 백엔드 워크북을 병행하며 API 연동, 인증·인가, 데이터 정합성, 테스트 및 배포를 실습한 개인 학습 프로젝트.</p>
+      <div class="d-flex gap-2 flex-wrap mt-4"><a class="btn btn-light" href="https://umcine-swart.vercel.app" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right me-1"></i>Vercel 데모</a><a class="btn btn-outline-light" href="https://github.com/mjhab/UMC-Study" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-1"></i>GitHub 저장소</a></div>
+    </div>
+    <div class="umc-metrics">
+      <div class="umc-metric"><b>1~10</b><small>워크북 학습 범위</small></div>
+      <div class="umc-metric"><b>2</b><small>Frontend · Backend</small></div>
+      <div class="umc-metric"><b>5</b><small>단위 테스트 통과</small></div>
+      <div class="umc-metric"><b>7</b><small>E2E 테스트 통과</small></div>
+    </div>
+  </div>
+  <p class="umc-notice mt-3">개인 실습으로 진행한 워크북 활동이며, 테스트 결과는 9주차 백엔드 기록 기준입니다.</p>
+</section>
+<section id="stack"><h2>01. 기술 스택 및 구현 범위</h2>
+  <div class="row g-3">
+    <div class="col-md-6"><div class="umc-panel"><h3><i class="bi bi-window me-2"></i>Frontend · UMCine</h3><p>영화 탐색, 회원가입·로그인, 프로필·즐겨찾기 기능 및 배포.</p><div class="mb-3"><span class="umc-tag">React</span><span class="umc-tag">TypeScript</span><span class="umc-tag">Vite</span><span class="umc-tag">Next.js</span><span class="umc-tag">TanStack Query</span><span class="umc-tag">Zustand</span><span class="umc-tag">ky</span><span class="umc-tag">Vercel</span></div><a href="https://github.com/mjhab/UMC-Study/commit/12eb7557edca1d7dd17380e5ce3f5c30f61d100a" target="_blank" rel="noopener noreferrer">Next.js 전환 코드 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+    <div class="col-md-6"><div class="umc-panel"><h3><i class="bi bi-server me-2"></i>Backend · REST API</h3><p>회원·인증·평점·즐겨찾기 API, 검증 및 접근 제어, 트랜잭션, 테스트.</p><div class="mb-3"><span class="umc-tag">NestJS</span><span class="umc-tag">TypeScript</span><span class="umc-tag">TypeORM</span><span class="umc-tag">MySQL</span><span class="umc-tag">JWT</span><span class="umc-tag">Swagger</span><span class="umc-tag">Jest</span><span class="umc-tag">Supertest</span><span class="umc-tag">SQL.js</span></div><a href="https://github.com/mjhab/UMC-Study/commit/3b67ec61ac55fb05a669838afd0f456131510144" target="_blank" rel="noopener noreferrer">API 테스트 코드 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+  </div>
+</section>
+<section id="weekly"><h2>02. 주차별 학습과 구현</h2>
+  <p class="umc-notice mb-3">1~5주차는 개별 주차 기록이 확보되기 전까지 초기 구현으로 묶었습니다. 확인된 커밋과 실습 결과를 중심으로 정리했습니다.</p>
+  <article class="umc-week"><div class="umc-week-head"><span class="umc-week-num">1~5주차</span><h3>개발 환경 구축 및 초기 영화 서비스</h3></div><div class="umc-week-grid"><div class="umc-week-col"><div class="umc-label">Frontend</div><ul><li>React·TypeScript·Vite 기반 UMCine 프로젝트 구성</li><li>영화 목록을 구현한 9월 초기 코드 확인</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/424f730ce73be034d147e31eb5fa3627a20dc28c" target="_blank" rel="noopener noreferrer">초기 영화 목록 커밋 <i class="bi bi-box-arrow-up-right"></i></a></div><div class="umc-week-col"><div class="umc-label">Backend</div><ul><li>후속 워크북에서 NestJS·TypeORM·MySQL 기반 API 개발을 확인. 초기 주차별 과제와 구현 범위는 별도 기록 미확보.</li></ul></div></div></article><article class="umc-week"><div class="umc-week-head"><span class="umc-week-num">6주차</span><h3>서버 상태 관리 및 API 구현</h3></div><div class="umc-week-grid"><div class="umc-week-col"><div class="umc-label">Frontend</div><ul><li>TanStack Query 기반 인기 영화 목록·페이지네이션·검색·상세 조회</li><li>쿼리 키와 캐시 동작을 Devtools·Network로 확인</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/ce131729a38fd8a93effb524f3ca5aef39a8feb2" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div><div class="umc-week-col"><div class="umc-label">Backend</div><ul><li>회원가입 DTO 검증, 이메일·닉네임 중복 확인 및 bcrypt 비밀번호 해싱</li><li>평점 등록·수정·삭제·회원별 조회, 중복 및 권한 오류 응답 검증</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/b51aa26dcd885a52f4a5c25e097eaa56ef7c7a84" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div></article><article class="umc-week"><div class="umc-week-head"><span class="umc-week-num">7주차</span><h3>인증·인가 기초</h3></div><div class="umc-week-grid"><div class="umc-week-col"><div class="umc-label">Frontend</div><ul><li>회원가입 폼 유효성 검사와 중복 확인 API·회원가입 API 연동</li><li>로그인 및 마이페이지 화면 구현 (실제 로그인 연동은 8주차)</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/b8cb41e5a38c9d142eb9b6513563a83691ca3949" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div><div class="umc-week-col"><div class="umc-label">Backend</div><ul><li>JWT 로그인 발급, AuthGuard 기반 인증 및 보호 API 설계</li><li>인증 사용자 정보와 평점 접근 권한 처리</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/f81cc1d1ecf92b1b84bc28275df88ecc554dad5f" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div></article><article class="umc-week"><div class="umc-week-head"><span class="umc-week-num">8주차</span><h3>실제 API 연동과 즐겨찾기</h3></div><div class="umc-week-grid"><div class="umc-week-col"><div class="umc-label">Frontend</div><ul><li>로그인·내 정보 조회/수정 API 연결, Zustand 인증 상태 관리</li><li>TanStack Query mutation을 활용한 즐겨찾기 등록·목록 화면 및 프로필 갱신</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/8b9c6bedf16e7b842d0fd998a9505838939e9d8c" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div><div class="umc-week-col"><div class="umc-label">Backend</div><ul><li>즐겨찾기 API 및 영화 레코드 저장 로직 구현</li><li>관련 데이터 변경을 트랜잭션으로 처리하고 빌드 확인</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/d35bb48be8d821d17166f18cc48e396c0bc8ceea" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div></article><article class="umc-week"><div class="umc-week-head"><span class="umc-week-num">9주차</span><h3>프레임워크 전환 및 API 품질 검증</h3></div><div class="umc-week-grid"><div class="umc-week-col"><div class="umc-label">Frontend</div><ul><li>React Router에서 Next.js App Router로 전환</li><li>레이아웃·Provider·동적 라우트·보호 페이지 구성 및 기존 API 연동 유지</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/12eb7557edca1d7dd17380e5ce3f5c30f61d100a" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div><div class="umc-week-col"><div class="umc-label">Backend</div><ul><li>Swagger API 문서 작성 및 예외 응답 검증</li><li>Jest 단위 테스트 5개, Supertest E2E 테스트 7개 통과 (SQL.js 테스트 DB)</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/3b67ec61ac55fb05a669838afd0f456131510144" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div></article><article class="umc-week"><div class="umc-week-head"><span class="umc-week-num">10주차</span><h3>배포 및 운영 환경 실습</h3></div><div class="umc-week-grid"><div class="umc-week-col"><div class="umc-label">Frontend</div><ul><li>Next.js Route Handler로 영화 목록·상세·검색 요청 처리</li><li>TMDB 토큰을 서버 환경변수로 관리, 빌드 후 Vercel 배포</li><li>영화 목록·검색·상세·마이페이지 화면 동작 확인</li></ul><a href="https://umcine-swart.vercel.app" target="_blank" rel="noopener noreferrer">Vercel 배포 페이지 <i class="bi bi-box-arrow-up-right"></i></a></div><div class="umc-week-col"><div class="umc-label">Backend</div><ul><li>워크북 학습 주제: EC2·RDS(MySQL) 기반 운영 환경 및 외부 API 문서 접근 설정</li><li>실제 AWS 배포 완료 여부는 확인되지 않아 구현 성과로 표기하지 않음.</li></ul></div></div></article>
+</section>
+<section id="decisions"><h2>03. 핵심 기술 적용 및 설계 이유</h2>
+<div class="row g-3">
+  <div class="col-md-6"><div class="umc-panel"><p class="umc-subtitle">Frontend · 서버 상태 관리</p><h3>TanStack Query로 데이터 조회·갱신 관리</h3><p>영화 목록·검색·상세의 쿼리 키를 분리해 필요한 데이터를 조회하고, 캐시를 활용해 불필요한 재요청을 줄이는 구조를 학습했습니다. Next.js 전환 후에도 기존 서버 상태 관리 흐름을 유지했습니다.</p><a href="https://github.com/mjhab/UMC-Study/commit/ce131729a38fd8a93effb524f3ca5aef39a8feb2" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+  <div class="col-md-6"><div class="umc-panel"><p class="umc-subtitle">Backend · 검증 및 권한</p><h3>입력 검증과 인증된 사용자 기준 접근 제어</h3><p>DTO·ValidationPipe로 입력 오류를 처리하고 bcrypt로 비밀번호를 해싱했습니다. JWT·AuthGuard로 인증 흐름을 분리하며 평점의 중복 생성과 다른 사용자의 데이터 수정·삭제를 제한했습니다.</p><a href="https://github.com/mjhab/UMC-Study/commit/f81cc1d1ecf92b1b84bc28275df88ecc554dad5f" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+  <div class="col-md-6"><div class="umc-panel"><p class="umc-subtitle">Backend · DB 정합성</p><h3>즐겨찾기와 영화 데이터의 트랜잭션 처리</h3><p>영화 레코드 저장과 즐겨찾기 생성처럼 연관된 쓰기 작업이 부분 성공으로 끝나지 않도록 트랜잭션으로 묶어 데이터 일관성을 고려했습니다.</p><a href="https://github.com/mjhab/UMC-Study/commit/d35bb48be8d821d17166f18cc48e396c0bc8ceea" target="_blank" rel="noopener noreferrer">구현 커밋 보기 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+  <div class="col-md-6"><div class="umc-panel"><p class="umc-subtitle">Frontend · 배포 환경</p><h3>Next.js Route Handler를 통한 외부 API 요청</h3><p>브라우저 대신 서버 측 Route Handler에서 TMDB에 요청하도록 구성해 API 토큰을 서버 환경변수에 두었습니다. 빌드 후 Vercel에 배포하여 주요 화면 동작을 확인했습니다.</p><a href="https://umcine-swart.vercel.app" target="_blank" rel="noopener noreferrer">배포 페이지 확인 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+</div>
+</section>
+<section id="verification"><h2>04. 테스트 및 검증</h2>
+<div class="row g-3">
+<div class="col-md-6"><div class="umc-panel"><h3>Backend</h3><div class="umc-flow mb-3"><span>Jest 5개</span><i class="bi bi-plus" aria-hidden="true"></i><span>E2E 7개</span></div><ul><li>단위 테스트 및 E2E 테스트 통과, 빌드 성공</li><li>정상 요청 및 중복·권한·인증 오류 응답 (409 / 403 / 401) 검증</li><li>Swagger로 API 요청·응답 문서화</li></ul><a href="https://github.com/mjhab/UMC-Study/commit/3b67ec61ac55fb05a669838afd0f456131510144" target="_blank" rel="noopener noreferrer">테스트 및 문서 커밋 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+<div class="col-md-6"><div class="umc-panel"><h3>Frontend</h3><div class="umc-flow mb-3"><span>Next.js Build</span><i class="bi bi-arrow-right" aria-hidden="true"></i><span>Vercel</span></div><ul><li>2026년 12월 배포 빌드 성공</li><li>영화 목록·검색·상세·마이페이지 화면 확인</li><li>운영 환경의 전체 인증 API 연동 검증 여부는 별도로 확인되지 않음</li></ul><a href="https://umcine-swart.vercel.app" target="_blank" rel="noopener noreferrer">배포 링크 <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+</div>
+</section>
+<section id="links"><h2>05. GitHub 및 결과물</h2>
+<p>주차별 코드는 하나의 UMC-Study 저장소에서 관리했습니다. 기본 브랜치 대신 아래 구현 커밋을 통해 확인할 수 있습니다.</p>
+<div class="d-flex flex-wrap gap-2 mb-3"><a class="btn btn-dark" href="https://github.com/mjhab/UMC-Study" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-1"></i>UMC-Study</a><a class="btn btn-outline-dark" href="https://github.com/mjhab/UMC-Study/tree/12eb7557edca1d7dd17380e5ce3f5c30f61d100a" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-1"></i>Frontend 코드</a><a class="btn btn-outline-dark" href="https://github.com/mjhab/UMC-Study/tree/3b67ec61ac55fb05a669838afd0f456131510144" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-1"></i>Backend 코드</a><a class="btn btn-outline-primary" href="https://umcine-swart.vercel.app" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right me-1"></i>UMCine 데모</a></div>
+<p class="umc-notice">배포 및 테스트 성과는 2026년 12월 실습 당시 기준입니다.</p>
+</section>
+<div class="text-center pt-4"><a class="btn btn-outline-primary" href="index.html#umc"><i class="bi bi-arrow-left me-1"></i>UMC 활동으로 돌아가기</a></div>
+</div></main>
+<footer class="footer" id="footer">
+<div class="container text-center">
+<p>© 2026 김효민 Portfolio</p>
+<div class="social-links d-flex justify-content-center mt-3">
+<a href="https://github.com/mjhab" target="_blank">
+<i class="bi bi-github"></i>
+</a>
+<a href="mailto:mjhab09@kau.kr">
+<i class="bi bi-envelope"></i>
+</a>
+</div>
+</div>
+</footer>
+<!-- Scroll Top -->
+<a class="scroll-top d-flex align-items-center justify-content-center" href="#" id="scroll-top"><i class="bi bi-arrow-up-short"></i></a>
+<!-- Preloader -->
+<div id="preloader"></div>
+<!-- Vendor JS Files -->
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/typed.js/typed.umd.js"></script>
+<script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<!-- Main JS File -->
+<script src="assets/js/main.js"></script>
+</body>
+</html>
